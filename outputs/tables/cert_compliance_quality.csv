@@ -1,0 +1,9 @@
+line,crew_status,shifts,defect_rate
+ASM-1,Fully certified crew,121,0.02
+ASM-1,Uncertified worker present,141,0.0225
+ASM-2,Fully certified crew,81,0.0226
+ASM-2,Uncertified worker present,181,0.0245
+FAB-1,Fully certified crew,125,0.0332
+FAB-1,Uncertified worker present,137,0.0385
+FAB-2,Fully certified crew,191,0.0241
+FAB-2,Uncertified worker present,71,0.0266

@@ -1,0 +1,9 @@
+line,shift,shortage_events,downtime_hours,est_units_lost,events_mon_fri
+FAB-1,Swing,16,17.6,297.0,7
+ASM-1,Swing,15,17.4,690.0,7
+ASM-2,Swing,13,15.2,499.0,6
+FAB-2,Swing,14,14.9,281.0,4
+FAB-2,Day,14,14.8,279.0,4
+FAB-1,Day,12,12.6,213.0,8
+ASM-1,Day,9,11.5,456.0,1
+ASM-2,Day,8,11.2,368.0,4

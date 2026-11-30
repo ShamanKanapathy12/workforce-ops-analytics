@@ -1,0 +1,981 @@
+worker_id,line,shift,date,required_cert,has_valid_cert,status
+W1001,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1001,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1003,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1003,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1003,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,False,BLOCKED: no valid line certification
+W1004,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1004,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1005,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1006,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1007,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1008,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1009,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1010,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1011,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1012,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1013,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1014,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1015,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1016,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1017,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1018,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1019,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1020,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1021,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1022,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1023,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1025,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1025,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1026,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1026,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1026,FAB-2,Day,2026-12-03,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-04,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-07,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-08,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-09,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-10,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-11,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1026,FAB-2,Day,2026-12-14,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1027,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1027,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1029,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1030,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1031,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1032,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1033,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-01,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-02,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-03,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-04,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-07,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-08,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-09,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-10,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-11,CNC Machine Operation,True,OK
+W1034,FAB-2,Day,2026-12-14,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1035,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1036,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1037,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1038,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1040,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1041,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1041,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1041,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1041,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1041,FAB-2,Swing,2026-12-07,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1041,FAB-2,Swing,2026-12-08,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1041,FAB-2,Swing,2026-12-09,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1041,FAB-2,Swing,2026-12-10,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1041,FAB-2,Swing,2026-12-11,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1041,FAB-2,Swing,2026-12-14,CNC Machine Operation,False,BLOCKED: no valid line certification
+W1042,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1042,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1043,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1044,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1045,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1045,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1046,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1047,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1048,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1049,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1050,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1052,ASM-1,Day,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1053,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1053,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1054,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1055,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1056,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1057,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1059,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1060,ASM-1,Swing,2026-12-01,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-02,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-03,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-04,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-07,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-08,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-09,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-10,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1060,ASM-1,Swing,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1061,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1061,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1062,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1063,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1064,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1065,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1066,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1068,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1069,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1070,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1071,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1072,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1073,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1074,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1076,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1077,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1079,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1080,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1081,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1082,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1083,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1084,ASM-2,Day,2026-12-01,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-02,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-03,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-04,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-07,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-08,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-09,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-10,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1084,ASM-2,Day,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1085,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1085,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1086,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1089,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1090,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1091,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1093,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1094,ASM-2,Swing,2026-12-01,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-02,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-03,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-04,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-07,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-08,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-09,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-10,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1094,ASM-2,Swing,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1098,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1098,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1099,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1100,ASM-2,Swing,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1100,ASM-2,Swing,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1101,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1101,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1102,FAB-1,Swing,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1102,FAB-1,Swing,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1103,ASM-1,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1103,ASM-1,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-01,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-02,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-03,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-04,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-07,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-08,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-09,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-10,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-11,Torque Tool Certification,True,OK
+W1104,ASM-2,Day,2026-12-14,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1106,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1107,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1109,FAB-1,Day,2026-12-01,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-02,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-03,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-04,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-07,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-08,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-09,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-10,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-11,AWS D1.1 Structural Welding,True,OK
+W1109,FAB-1,Day,2026-12-14,AWS D1.1 Structural Welding,True,OK
+W1110,FAB-2,Swing,2026-12-01,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-02,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-03,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-04,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-07,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-08,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-09,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-10,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-11,CNC Machine Operation,True,OK
+W1110,FAB-2,Swing,2026-12-14,CNC Machine Operation,True,OK
+W1112,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1112,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-01,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-02,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-03,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-04,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-07,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-08,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-09,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-10,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-11,Torque Tool Certification,True,OK
+W1113,ASM-1,Day,2026-12-14,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-01,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-02,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-03,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-04,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-07,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-08,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-09,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-10,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-11,Torque Tool Certification,True,OK
+W1114,ASM-2,Swing,2026-12-14,Torque Tool Certification,True,OK
+W1116,ASM-2,Swing,2026-12-01,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-02,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-03,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-04,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-07,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-08,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-09,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-10,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1116,ASM-2,Swing,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-01,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-02,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-03,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-04,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-07,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-08,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-09,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-10,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-11,Torque Tool Certification,False,BLOCKED: no valid line certification
+W1117,ASM-2,Day,2026-12-14,Torque Tool Certification,False,BLOCKED: no valid line certification

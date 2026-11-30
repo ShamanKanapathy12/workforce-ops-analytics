@@ -1,0 +1,5 @@
+line,department,process,target_crew,required_cert,shift_hours,std_units_per_labor_hour
+FAB-1,Fabrication,Welding,12,AWS D1.1 Structural Welding,8,1.5
+FAB-2,Fabrication,CNC Machining,10,CNC Machine Operation,8,2.0
+ASM-1,Assembly,Final Assembly,14,Torque Tool Certification,8,3.0
+ASM-2,Assembly,Final Assembly,14,Torque Tool Certification,8,2.5

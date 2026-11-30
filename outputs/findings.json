@@ -1,0 +1,138 @@
+{
+  "period": "2026-06-01 to 2026-11-30 (131 weekdays, 2 shifts, 4 lines)",
+  "plant": {
+    "shifts": 1048.0,
+    "units_produced": 227397.0,
+    "plan_attainment": 0.9434,
+    "defect_rate": 0.025,
+    "labor_hours": 105042.0,
+    "overtime_hours": 7378.0,
+    "ot_pct_of_regular": 0.0755,
+    "labor_cost": 2895982.0,
+    "overtime_cost": 294539.0,
+    "absence_rate": 0.0518,
+    "share_shifts_understaffed": 0.2061
+  },
+  "problem_crew": "ASM-2 Swing",
+  "problem_crew_absence_rate": 0.0845,
+  "other_crews_absence_rate_avg": 0.04677142857142857,
+  "problem_crew_ot_pct": 0.1272,
+  "other_crews_ot_pct_avg": 0.06798571428571429,
+  "problem_crew_ot_cost": 63122.0,
+  "problem_crew_share_of_plant_ot_cost": 0.21430705506892103,
+  "excess_ot_hours_6mo": 739.4680000000001,
+  "excess_ot_cost_6mo": 29374.83112806797,
+  "problem_crew_separations": 10,
+  "problem_crew_annualized_turnover": 1.5325,
+  "plant_separations": 19,
+  "understaffed_share": 0.2061,
+  "understaffed_plan_attainment": 0.8595,
+  "staffed_plan_attainment": 0.9687,
+  "understaffed_defect_rate": 0.0246,
+  "staffed_defect_rate": 0.0251,
+  "understaffed_cost_per_good_unit": 12.79,
+  "staffed_cost_per_good_unit": 12.84,
+  "regression_r2": 0.18153619520121167,
+  "defect_rate_per_ot_hour": 0.0023633661815712576,
+  "defect_rate_per_ot_hour_t": 2.701571943279714,
+  "defect_rate_new_hire_coef": 0.012164599660441307,
+  "defect_rate_uncert_coef": 0.02771083796152558,
+  "defect_rate_uncert_t": 4.269727812701609,
+  "cert_compliance": [
+    {
+      "line": "ASM-2",
+      "worker_shifts": 3300,
+      "uncertified_worker_shifts": 276,
+      "uncertified_share": 0.0836,
+      "workers_affected": 24
+    },
+    {
+      "line": "FAB-1",
+      "worker_shifts": 2980,
+      "uncertified_worker_shifts": 197,
+      "uncertified_share": 0.0661,
+      "workers_affected": 12
+    },
+    {
+      "line": "ASM-1",
+      "worker_shifts": 3444,
+      "uncertified_worker_shifts": 164,
+      "uncertified_share": 0.0476,
+      "workers_affected": 15
+    },
+    {
+      "line": "FAB-2",
+      "worker_shifts": 2484,
+      "uncertified_worker_shifts": 79,
+      "uncertified_share": 0.0318,
+      "workers_affected": 6
+    }
+  ],
+  "fab1_defect_uncertified": 0.0385,
+  "fab1_defect_certified": 0.0332,
+  "cert_quality_by_line": [
+    {
+      "line": "ASM-1",
+      "crew_status": "Fully certified crew",
+      "shifts": 121,
+      "defect_rate": 0.02
+    },
+    {
+      "line": "ASM-1",
+      "crew_status": "Uncertified worker present",
+      "shifts": 141,
+      "defect_rate": 0.0225
+    },
+    {
+      "line": "ASM-2",
+      "crew_status": "Fully certified crew",
+      "shifts": 81,
+      "defect_rate": 0.0226
+    },
+    {
+      "line": "ASM-2",
+      "crew_status": "Uncertified worker present",
+      "shifts": 181,
+      "defect_rate": 0.0245
+    },
+    {
+      "line": "FAB-1",
+      "crew_status": "Fully certified crew",
+      "shifts": 125,
+      "defect_rate": 0.0332
+    },
+    {
+      "line": "FAB-1",
+      "crew_status": "Uncertified worker present",
+      "shifts": 137,
+      "defect_rate": 0.0385
+    },
+    {
+      "line": "FAB-2",
+      "crew_status": "Fully certified crew",
+      "shifts": 191,
+      "defect_rate": 0.0241
+    },
+    {
+      "line": "FAB-2",
+      "crew_status": "Uncertified worker present",
+      "shifts": 71,
+      "defect_rate": 0.0266
+    }
+  ],
+  "plant_uncertified_share": 0.058650065530799475,
+  "problem_crew_understaffed_share": 0.6412,
+  "problem_crew_plan_attainment": 0.8814,
+  "problem_crew_early_separations": 4,
+  "expiring_certs_next_60d": 31,
+  "absence_mon": 0.0655,
+  "absence_fri": 0.0705,
+  "absence_midweek": 0.04083333333333333,
+  "top_downtime_reason": {
+    "downtime_reason": "Material shortage",
+    "events": 101,
+    "total_minutes": 6911,
+    "total_hours": 115.2,
+    "avg_minutes_per_event": 68.0
+  }
+}

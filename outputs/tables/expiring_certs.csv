@@ -1,0 +1,32 @@
+worker_id,line,shift,cert_name,expiry_date
+W1003,FAB-1,Day,AWS D1.1 Structural Welding,2026-12-01
+W1026,FAB-2,Day,CNC Machine Operation,2026-12-02
+W1052,ASM-1,Day,Lockout/Tagout Safety,2026-12-03
+W1041,FAB-2,Swing,CNC Machine Operation,2026-12-04
+W1081,ASM-2,Day,Lockout/Tagout Safety,2026-12-04
+W1031,FAB-2,Day,Lockout/Tagout Safety,2026-12-06
+W1068,ASM-1,Swing,Lockout/Tagout Safety,2026-12-08
+W1038,FAB-2,Swing,Lockout/Tagout Safety,2026-12-10
+W1100,ASM-2,Swing,Torque Tool Certification,2026-12-10
+W1052,ASM-1,Day,Torque Tool Certification,2026-12-12
+W1068,ASM-1,Swing,Torque Tool Certification,2026-12-14
+W1009,FAB-1,Day,Lockout/Tagout Safety,2026-12-19
+W1031,FAB-2,Day,CNC Machine Operation,2026-12-19
+W1027,FAB-2,Day,CNC Machine Operation,2026-12-20
+W1038,FAB-2,Swing,CNC Machine Operation,2026-12-20
+W1014,FAB-1,Swing,Lockout/Tagout Safety,2026-12-22
+W1043,FAB-2,Swing,CNC Machine Operation,2026-12-23
+W1043,FAB-2,Swing,Lockout/Tagout Safety,2026-12-23
+W1013,FAB-1,Swing,AWS D1.1 Structural Welding,2026-12-24
+W1081,ASM-2,Day,Torque Tool Certification,2026-12-31
+W1089,ASM-2,Swing,Lockout/Tagout Safety,2027-01-04
+W1057,ASM-1,Day,Lockout/Tagout Safety,2027-01-05
+W1010,FAB-1,Day,Lockout/Tagout Safety,2027-01-09
+W1014,FAB-1,Swing,AWS D1.1 Structural Welding,2027-01-10
+W1020,FAB-1,Swing,Lockout/Tagout Safety,2027-01-11
+W1049,ASM-1,Day,Lockout/Tagout Safety,2027-01-15
+W1009,FAB-1,Day,AWS D1.1 Structural Welding,2027-01-17
+W1089,ASM-2,Swing,Torque Tool Certification,2027-01-17
+W1034,FAB-2,Day,Lockout/Tagout Safety,2027-01-20
+W1011,FAB-1,Day,Lockout/Tagout Safety,2027-01-24
+W1050,ASM-1,Day,Lockout/Tagout Safety,2027-01-28

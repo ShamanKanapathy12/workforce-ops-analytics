@@ -1,0 +1,9 @@
+line,shift,department,target_crew,avg_present,absence_rate,share_shifts_understaffed,overtime_hours,overtime_cost,ot_pct_of_regular,plan_attainment,units_per_labor_hour,std_units_per_labor_hour,defect_rate,labor_cost_per_good_unit,crew
+ASM-1,Day,Assembly,14,13.1,0.0471,0.2061,989.0,40462.0,0.0719,0.947,2.826,3.0,0.0217,10.03,ASM-1 Day
+ASM-1,Swing,Assembly,14,13.2,0.0522,0.2137,945.5,36805.0,0.0686,0.952,2.843,3.0,0.0209,9.48,ASM-1 Swing
+ASM-2,Day,Assembly,14,13.3,0.0419,0.1298,907.0,35375.0,0.0652,0.9639,2.386,2.5,0.0225,11.33,ASM-2 Day
+ASM-2,Swing,Assembly,14,11.9,0.0845,0.6412,1589.0,63122.0,0.1272,0.8814,2.297,2.5,0.0255,12.3,ASM-2 Swing
+FAB-1,Day,Fabrication,12,11.5,0.0384,0.0687,739.0,29710.0,0.0614,0.973,1.437,1.5,0.0356,19.38,FAB-1 Day
+FAB-1,Swing,Fabrication,12,11.3,0.0563,0.1756,843.5,33879.0,0.0714,0.9343,1.393,1.5,0.0365,20.05,FAB-1 Swing
+FAB-2,Day,Fabrication,10,9.5,0.0445,0.1069,648.5,26043.0,0.0651,0.9637,1.903,2.0,0.025,14.64,FAB-2 Day
+FAB-2,Swing,Fabrication,10,9.5,0.047,0.1069,716.5,29144.0,0.0723,0.9516,1.878,2.0,0.0246,15.03,FAB-2 Swing

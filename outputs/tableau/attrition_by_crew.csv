@@ -1,0 +1,9 @@
+line,shift,avg_headcount,separations,separations_under_90_days,annualized_turnover
+ASM-2,Swing,13.0,10,4,1.5325
+ASM-1,Day,13.8,2,0,0.2895
+ASM-2,Day,13.9,2,0,0.2879
+FAB-2,Swing,9.9,1,0,0.2011
+FAB-2,Day,10.0,1,0,0.2004
+FAB-1,Day,11.9,1,0,0.1671
+FAB-1,Swing,11.9,1,0,0.1671
+ASM-1,Swing,13.9,1,0,0.1436

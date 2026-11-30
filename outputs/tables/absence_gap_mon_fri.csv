@@ -1,0 +1,9 @@
+line,shift,avg_gap_mon_fri,avg_gap_midweek,avg_ot_hours_mon_fri,avg_ot_hours_midweek
+ASM-2,Swing,2.34,1.91,13.4,11.3
+ASM-1,Day,1.08,0.73,8.2,7.1
+FAB-1,Swing,1.02,0.54,7.6,5.6
+ASM-1,Swing,0.98,0.74,7.5,7.0
+ASM-2,Day,0.98,0.55,7.7,6.4
+FAB-2,Swing,0.72,0.44,6.2,5.0
+FAB-2,Day,0.64,0.38,5.5,4.6
+FAB-1,Day,0.62,0.45,6.2,5.3

@@ -1,0 +1,5 @@
+downtime_reason,events,total_minutes,total_hours,avg_minutes_per_event
+Material shortage,101,6911,115.2,68.0
+Machine breakdown,64,4106,68.4,64.0
+Changeover,53,3668,61.1,69.0
+Quality hold,30,1828,30.5,61.0
